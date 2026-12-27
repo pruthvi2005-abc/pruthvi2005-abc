@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Pruthvish Kurgod
 
-<!--
-**pruthvi2005-abc/pruthvi2005-abc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science and Engineering student at Presidency University, Bangalore (class of 2027), looking for entry-level software developer roles.
 
-Here are some ideas to get you started:
+## Projects
+- **AI-Based Skill Assessment and Career Guidance System:** Streamlit app with a 20-question skills assessment, an AI chatbot and MongoDB storage
+- **Python Internship Projects (Pinnacle Labs):** interactive Image Slider and Basic Calculator
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+Python, Java, JavaScript, C, HTML, CSS, MySQL, MongoDB, Git
+
+## Contact
+kurgodpruthvish@gmail.com
